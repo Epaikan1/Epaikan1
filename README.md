@@ -12,7 +12,7 @@ Je m'appelle Edris Paikan, un passionné d'informatique et de développement web
 
 ## 💼 Expérience Professionnelle
 
-- **Data Analyst chez [Nom de l'Entreprise]**
+- **Data Analyst chez**
   - Analyse de données pour optimiser les processus commerciaux
   - Création de tableaux de bord interactifs
   - Automatisation des rapports de performance
