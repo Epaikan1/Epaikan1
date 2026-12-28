@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#companies">Companies</a> · <a href="#the-braike-platform">Platform</a> · <a href="#open-source">Open source</a> · <a href="#tech">Tech</a> · <a href="#books">Books</a> · <a href="#contact">Contact</a>
+  <a href="#companies">Companies</a> · <a href="#the-braike-platform">Platform</a> · <a href="#ai-research">AI research</a> · <a href="#visual-and-creative-work">Creative</a> · <a href="#open-source">Open source</a> · <a href="#tech">Tech</a> · <a href="#books">Books</a> · <a href="#contact">Contact</a>
 </p>
 
 **CTO and co-founder of [Braike](https://braike.com)**, an AI-powered paid media agency based in Paris.
@@ -34,6 +34,57 @@ I'm fascinated by the universe and by what the future holds. My dream is to die 
 
 > **Three awards for Pilot** at the 2026 Cas d'OR du Search Marketing in France: Gold (optimization platform), Silver (B2B search campaign) and the Innovation Prize.
 
+## APIs and integrations
+
+Building Pilot means working with a lot of platforms: official APIs, OAuth, nightly data collection and MCP tools. Some of them:
+
+**Advertising**
+
+<p>
+<img alt="Google Ads" src="https://img.shields.io/badge/Google%20Ads-1b1420?style=flat-square&logo=googleads&logoColor=ff8a4c">
+<img alt="Meta Ads" src="https://img.shields.io/badge/Meta%20Ads-1b1420?style=flat-square&logo=meta&logoColor=ff8a4c">
+<img alt="TikTok Ads" src="https://img.shields.io/badge/TikTok%20Ads-1b1420?style=flat-square&logo=tiktok&logoColor=ff8a4c">
+<img alt="LinkedIn Ads" src="https://img.shields.io/badge/LinkedIn%20Ads-1b1420?style=flat-square">
+<img alt="Microsoft Advertising" src="https://img.shields.io/badge/Microsoft%20Advertising-1b1420?style=flat-square">
+<img alt="Amazon Ads" src="https://img.shields.io/badge/Amazon%20Ads-1b1420?style=flat-square">
+<img alt="Pinterest Ads" src="https://img.shields.io/badge/Pinterest%20Ads-1b1420?style=flat-square&logo=pinterest&logoColor=ff8a4c">
+<img alt="Snapchat Ads" src="https://img.shields.io/badge/Snapchat%20Ads-1b1420?style=flat-square&logo=snapchat&logoColor=ff8a4c">
+<img alt="Reddit Ads" src="https://img.shields.io/badge/Reddit%20Ads-1b1420?style=flat-square&logo=reddit&logoColor=ff8a4c">
+<img alt="Spotify Ads" src="https://img.shields.io/badge/Spotify%20Ads-1b1420?style=flat-square&logo=spotify&logoColor=ff8a4c">
+<img alt="Uber Ads" src="https://img.shields.io/badge/Uber%20Ads-1b1420?style=flat-square&logo=uber&logoColor=ff8a4c">
+<img alt="Apple Ads" src="https://img.shields.io/badge/Apple%20Ads-1b1420?style=flat-square">
+<img alt="OpenAI Ads" src="https://img.shields.io/badge/OpenAI%20Ads-1b1420?style=flat-square">
+<img alt="Display & Video 360" src="https://img.shields.io/badge/Display%20%26%20Video%20360-1b1420?style=flat-square">
+<img alt="Search Ads 360" src="https://img.shields.io/badge/Search%20Ads%20360-1b1420?style=flat-square">
+<img alt="Campaign Manager 360" src="https://img.shields.io/badge/Campaign%20Manager%20360-1b1420?style=flat-square">
+</p>
+
+**Analytics, SEO and commerce**
+
+<p>
+<img alt="Google Analytics 4" src="https://img.shields.io/badge/Google%20Analytics%204-1b1420?style=flat-square&logo=googleanalytics&logoColor=ff8a4c">
+<img alt="Search Console" src="https://img.shields.io/badge/Search%20Console-1b1420?style=flat-square&logo=googlesearchconsole&logoColor=ff8a4c">
+<img alt="Tag Manager" src="https://img.shields.io/badge/Tag%20Manager-1b1420?style=flat-square&logo=googletagmanager&logoColor=ff8a4c">
+<img alt="Merchant Center" src="https://img.shields.io/badge/Merchant%20Center-1b1420?style=flat-square">
+<img alt="Google Business Profile" src="https://img.shields.io/badge/Google%20Business%20Profile-1b1420?style=flat-square">
+<img alt="Semrush" src="https://img.shields.io/badge/Semrush-1b1420?style=flat-square&logo=semrush&logoColor=ff8a4c">
+<img alt="DataForSEO" src="https://img.shields.io/badge/DataForSEO-1b1420?style=flat-square">
+<img alt="Magento" src="https://img.shields.io/badge/Magento-1b1420?style=flat-square">
+</p>
+
+**CRM, content and collaboration**
+
+<p>
+<img alt="Salesforce" src="https://img.shields.io/badge/Salesforce-1b1420?style=flat-square">
+<img alt="Sellsy" src="https://img.shields.io/badge/Sellsy-1b1420?style=flat-square">
+<img alt="WordPress" src="https://img.shields.io/badge/WordPress-1b1420?style=flat-square&logo=wordpress&logoColor=ff8a4c">
+<img alt="Gmail" src="https://img.shields.io/badge/Gmail-1b1420?style=flat-square&logo=gmail&logoColor=ff8a4c">
+<img alt="Google Drive" src="https://img.shields.io/badge/Google%20Drive-1b1420?style=flat-square&logo=googledrive&logoColor=ff8a4c">
+<img alt="Outlook" src="https://img.shields.io/badge/Outlook-1b1420?style=flat-square">
+<img alt="OneDrive" src="https://img.shields.io/badge/OneDrive-1b1420?style=flat-square">
+<img alt="Slack" src="https://img.shields.io/badge/Slack-1b1420?style=flat-square">
+</p>
+
 ## MCP servers
 
 I design MCP servers that connect AI assistants to marketing tools:
@@ -48,10 +99,43 @@ I founded Valtier, a cybersecurity company. I also work on other security projec
 
 ## AI research
 
-I'm a self-taught AI researcher, and I learn by building things from scratch:
+I'm a self-taught AI researcher. I work with open models and learn by building things from scratch.
 
+**Open models and chatbots**
+- **Open chatbots:** fully open assistants built on models and projects from Hugging Face
+- **Expert models:** training and fine-tuning open models for specialized fields
 - **Mini transformer:** a small language model for marketing text, from tokenizer to training, generation and inspection
+
+**Datasets**
+- **Media:** datasets for advertising and marketing models, built for Hugging Face and other platforms
+- **Cybersecurity:** datasets for security-focused models
+
+**Drones and autonomous driving**
+- **Point-to-point drones:** autonomous flight from point A to point B
 - **Drone school:** a simulated 2D drone, from PID control and Kalman filters to a trained AI pilot
+- **Self-driving:** work around [openpilot](https://github.com/commaai/openpilot) and [opendbc](https://github.com/commaai/opendbc), comma.ai's open source driver assistance stack
+
+## Visual and creative work
+
+I also design and produce visuals, from the first idea to the final file:
+
+- **Ad creatives:** images and videos for paid media campaigns
+- **AI images and video:** generation, editing and automated production
+- **Brand and web:** landing pages, interfaces, presentations and motion design
+- **Books:** covers, illustrations and page layout
+
+<p>
+<img alt="Figma" src="https://img.shields.io/badge/Figma-1b1420?style=flat-square&logo=figma&logoColor=ff8a4c">
+<img alt="Canva" src="https://img.shields.io/badge/Canva-1b1420?style=flat-square">
+<img alt="Remotion" src="https://img.shields.io/badge/Remotion-1b1420?style=flat-square">
+<img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-1b1420?style=flat-square&logo=ffmpeg&logoColor=ff8a4c">
+<img alt="ComfyUI" src="https://img.shields.io/badge/ComfyUI-1b1420?style=flat-square">
+<img alt="Stable Diffusion" src="https://img.shields.io/badge/Stable%20Diffusion-1b1420?style=flat-square">
+<img alt="Runway" src="https://img.shields.io/badge/Runway-1b1420?style=flat-square">
+<img alt="Google Veo" src="https://img.shields.io/badge/Google%20Veo-1b1420?style=flat-square">
+<img alt="Imagen" src="https://img.shields.io/badge/Imagen-1b1420?style=flat-square">
+<img alt="ElevenLabs" src="https://img.shields.io/badge/ElevenLabs-1b1420?style=flat-square&logo=elevenlabs&logoColor=ff8a4c">
+</p>
 
 ## Open source
 
