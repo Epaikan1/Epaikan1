@@ -37,10 +37,9 @@ Contributions proposées à d'autres projets :
 
 [Toutes mes pull requests publiques](https://github.com/search?q=author%3AEpaikan1+type%3Apr+is%3Apublic&type=pullrequests)
 
-## Aussi
+## Autre projet professionnel
 
 - **Findjob** : fondateur de cette plateforme qui automatise les candidatures en alternance
-- **Hackathons** : plus de 30 disputés, autour de l'IA et du cloud
 
 ## Technique
 
