@@ -44,7 +44,7 @@ I have also worked as a data analyst, and as a business analyst for an M&A consu
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3><a href="https://pilot.braike.com">Pilot</a></h3>AI copilot for paid media: campaign analysis in chat, dashboards, reports, automations, and changes submitted for approval. 49 connectors, including 20 ad platforms.</td>
+<td width="50%" valign="top"><h3><a href="https://pilot.braike.com">Pilot</a></h3>AI copilot for paid media: campaign analysis in chat, dashboards, reports, automations, and changes submitted for approval. 49 built-in connectors, including 20 ad platforms, and a catalog of 442 tools it can connect to.</td>
 <td width="50%" valign="top"><h3><a href="https://github.com/BRAIKERS/pilot-mcp">Pilot MCP</a></h3>Google Ads, Meta, TikTok, LinkedIn, GA4, Search Console and more, inside Claude, ChatGPT, Cursor or any MCP client.</td>
 </tr>
 <tr>
@@ -57,7 +57,9 @@ I have also worked as a data analyst, and as a business analyst for an M&A consu
 
 ## APIs and integrations
 
-Building Pilot means working with a lot of platforms: official APIs, OAuth, nightly data collection and MCP tools. Some of them:
+**More than 400 platforms.** Pilot has 49 built-in connectors and a [catalog of 442 tools](https://pilot.braike.com/connecteurs) it can connect to.
+
+I integrate platforms through their APIs, working from their online documentation: authentication, endpoints, quotas, data collection and MCP tools. Some of them:
 
 **Advertising**
 
@@ -131,6 +133,10 @@ I'm a self-taught AI researcher. I work with open models and learn by building t
 - **Media:** datasets for advertising and marketing models, built for Hugging Face and other platforms
 - **Cybersecurity:** datasets for security-focused models
 
+**Embedded computer vision**
+- **Cameras:** vision models that run directly on the device, to detect and understand what the camera sees
+- **Drones:** onboard vision to help a drone perceive its surroundings and navigate
+
 **Drones and autonomous driving**
 - **Point-to-point drones:** autonomous flight from point A to point B
 - **Drone school:** a simulated 2D drone, from PID control and Kalman filters to a trained AI pilot
@@ -141,6 +147,7 @@ I'm a self-taught AI researcher. I work with open models and learn by building t
 I also design and produce visuals, from the first idea to the final file:
 
 - **Ad creatives:** images and videos for paid media campaigns
+- **LLM-driven creation:** language models that turn a brief into concepts, copy, prompts and ad variations
 - **AI images and video:** generation, editing and automated production
 - **Brand and web:** landing pages, interfaces, presentations and motion design
 - **Books:** covers, illustrations and page layout
@@ -269,6 +276,13 @@ Contributions submitted to other projects:
 <summary><b>More: machine learning, security, ad platforms, analytics, automation</b></summary>
 
 <br>
+
+**Computer vision**
+
+<p>
+<img alt="Object detection" src="https://img.shields.io/badge/Object%20detection-1b1420?style=flat-square">
+<img alt="Edge AI" src="https://img.shields.io/badge/Edge%20AI-1b1420?style=flat-square">
+</p>
 
 **Machine learning**
 
