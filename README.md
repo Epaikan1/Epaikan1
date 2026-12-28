@@ -5,7 +5,7 @@
 **CTO and co-founder of [Braike](https://braike.com)**, an AI-powered paid media agency based in Paris.
 I build AI agents and MCP servers, run projects in cybersecurity and job search, do self-taught AI research, and write books.
 
-I'm fascinated by the universe and by what the future holds. Mars is up there for a reason.
+I'm fascinated by the universe and by what the future holds. My dream is to die on Mars, after a long life spent building the future.
 
 ## Companies
 
