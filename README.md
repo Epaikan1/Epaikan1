@@ -38,7 +38,6 @@ I have also worked as a data analyst, and as a business analyst for an M&A consu
 - **Bachelor's degree, AI and Big Data:** ESIEE-IT, 2024
 - **Bachelor's degree, general computer science:** CNAM, 2024
 - **Data engineering:** specialized training track
-- **Microsoft certifications:** Power BI Data Analyst (PL-300), Power Platform Fundamentals
 
 ## The Braike platform
 
