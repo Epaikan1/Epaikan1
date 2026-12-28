@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#companies">Companies</a> · <a href="#experience">Experience</a> · <a href="#education">Education</a> · <a href="#the-braike-platform">Platform</a> · <a href="#ai-research">AI research</a> · <a href="#visual-and-creative-work">Creative</a> · <a href="#open-source">Open source</a> · <a href="#tech">Tech</a> · <a href="#books">Books</a> · <a href="#contact">Contact</a>
+  <a href="#companies">Companies</a> · <a href="#experience">Experience</a> · <a href="#education">Education</a> · <a href="#the-braike-platform">Platform</a> · <a href="#ai-research">AI research</a> · <a href="#visual-and-creative-work">Creative</a> · <a href="#community">Community</a> · <a href="#open-source">Open source</a> · <a href="#tech">Tech</a> · <a href="#books">Books</a> · <a href="#contact">Contact</a>
 </p>
 
 **CTO and co-founder of [Braike](https://braike.com)**, an AI-powered paid media agency based in Paris.
@@ -163,6 +163,10 @@ I also design and produce visuals, from the first idea to the final file:
 <img alt="Imagen" src="https://img.shields.io/badge/Imagen-1b1420?style=flat-square">
 <img alt="ElevenLabs" src="https://img.shields.io/badge/ElevenLabs-1b1420?style=flat-square&logo=elevenlabs&logoColor=ff8a4c">
 </p>
+
+## Community
+
+I work with the open media community and take part in projects with one goal: helping companies make greater use of AI and technology.
 
 ## Open source
 
