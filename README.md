@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#companies">Companies</a> · <a href="#the-braike-platform">Platform</a> · <a href="#ai-research">AI research</a> · <a href="#visual-and-creative-work">Creative</a> · <a href="#open-source">Open source</a> · <a href="#tech">Tech</a> · <a href="#books">Books</a> · <a href="#contact">Contact</a>
+  <a href="#companies">Companies</a> · <a href="#experience">Experience</a> · <a href="#education">Education</a> · <a href="#the-braike-platform">Platform</a> · <a href="#ai-research">AI research</a> · <a href="#visual-and-creative-work">Creative</a> · <a href="#open-source">Open source</a> · <a href="#tech">Tech</a> · <a href="#books">Books</a> · <a href="#contact">Contact</a>
 </p>
 
 **CTO and co-founder of [Braike](https://braike.com)**, an AI-powered paid media agency based in Paris.
@@ -18,6 +18,27 @@ I'm fascinated by the universe and by what the future holds. My dream is to die 
 | **[Braike](https://braike.com)** | Paid media agency and complete platform for media teams | CTO, co-founder |
 | **[Findjob](https://www.findjob.tech)** | Automates job and apprenticeship applications in France | CEO, founder |
 | **Valtier** | Cybersecurity | Founder |
+
+## Experience
+
+| Period | Role | Company |
+|---|---|---|
+| Since June 2026 | **CTO and co-founder** | Braike |
+| Since Feb. 2026 | **CEO and founder** | Findjob |
+| Oct. 2024 – Feb. 2026 | **AI and data engineer**, creator of VoicIA and Peakace.app | HEROIKS, media group |
+| Sept. 2022 – Jan. 2025 | **Data consultant** | Independent |
+| Aug. 2023 – Sept. 2024 | **Data engineer**: analysis, reporting, automation | Didaxis |
+| Oct. 2021 – Aug. 2023 | **Software developer**: full-stack work on the EOLYS platform | Didaxis |
+
+I have also worked as a data analyst, and as a business analyst for an M&A consulting firm.
+
+## Education
+
+- **Master's degree:** artificial intelligence
+- **Bachelor's degree, AI and Big Data:** ESIEE-IT, 2024
+- **Bachelor's degree, general computer science:** CNAM, 2024
+- **Data engineering:** specialized training track
+- **Microsoft certifications:** Power BI Data Analyst (PL-300), Power Platform Fundamentals
 
 ## The Braike platform
 
